@@ -1,1 +1,1 @@
-### This work has allowed us to put into practice everything learned in the theorical classes. We have seen the operation of the arduino system, the servomotors and the ultrasound, which have made it possible for the doll to move. 
+### This work has allowed us to put into practice everything learned in the theorical classes. We have seen the operation of the Arduino system, the servomotors and the ultrasonic, which have made it possible for the doll to move.
