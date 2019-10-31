@@ -4,7 +4,7 @@ In this project we use :
 * -1 ELEGOO UNO R3 controller board 
 * -2 resistors
 * -Jumpers
-* -1 plate for electronic components
+* -1 protoboard
 * -2 Leds
 * -1 ultrasound HC-SR04
 * -Computer
