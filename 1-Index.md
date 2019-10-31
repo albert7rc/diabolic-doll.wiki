@@ -1,3 +1,5 @@
+## Albert Amela, Rafael Rabasa, David Murria
+
 ### In this project we have made a diabolic doll that works with an Arduino system. We use servo motors to move her hands, and two LED's so we can light her eyes.
 
 ### 1. Index
