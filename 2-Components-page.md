@@ -1,17 +1,24 @@
 In this project we use :
 
-* -2 Tower Pro MG90S micro servo
-* -1 ELEGOO UNO R3 controller board 
-* -2 resistors
-* -Jumpers
-* -1 protoboard
-* -2 LED's
-* -1 ultrasound HC-SR04
-* -Computer
+# Electric Components
+* -Tower Pro MG90S micro servo x 2
+* -ELEGOO UNO R3 controller board x 1
+* -Resistors x 2 
+* -Jumpers x 23
+* -Protoboard x 1
+* -Red LED's x 2
+* -Ultrasound HC-SR04 x 1
+* -Computer x 1
+* -USB cable for the Arduino controller x 1
+
+***
+
+# Nonelectric Components
+* -Wood Strips x 1
+* -Doll x 1
+* -Red paint x 1
+* -Brush x 1
 * -Arduino program 
-* -USB cable for the Arduino controller
-* -Wood Strips
-* -Doll
 
 
 
