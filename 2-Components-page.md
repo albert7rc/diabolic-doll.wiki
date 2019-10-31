@@ -7,7 +7,7 @@ In this project we use :
 * -Jumpers x 23
 * -Protoboard x 1
 * -Red LED's x 2
-* -Ultrasound HC-SR04 x 1
+* -Ultrasonic HC-SR04 x 1
 * -Computer x 1
 * -USB cable for the Arduino controller x 1
 
@@ -18,7 +18,7 @@ In this project we use :
 * -Doll x 1
 * -Red paint x 1
 * -Brush x 1
-* -Arduino program 
+* -Arduino software
 
 
 
