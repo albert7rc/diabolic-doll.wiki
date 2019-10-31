@@ -1,1 +1,1 @@
-aa
+![](https://github.com/albert7rc/diabolic-doll/blob/master/diagrama.jpg)
