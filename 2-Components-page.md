@@ -3,7 +3,7 @@ In this project we use :
 # Electric Components
 * -Tower Pro MG90S micro servo x 2
 * -ELEGOO UNO R3 controller board x 1
-* -Resistors x 2 
+* -Resistors 220Ω x 2 
 * -Jumpers x 23
 * -Protoboard x 1
 * -Red LED's x 2
