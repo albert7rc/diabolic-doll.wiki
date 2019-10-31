@@ -5,11 +5,13 @@ In this project we use :
 * -2 resistors
 * -Jumpers
 * -1 protoboard
-* -2 Leds
+* -2 LED's
 * -1 ultrasound HC-SR04
 * -Computer
 * -Arduino program 
 * -USB cable for the Arduino controller
+* -Wood Strips
+* -Doll
 
 
 
