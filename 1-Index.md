@@ -1,4 +1,4 @@
-### In this project we have made a diabolic doll that works with an arduino system. We use servo motors to move her hands, and two LED's to light her eyes.
+### In this project we have made a diabolic doll that works with an Arduino system. We use servo motors to move her hands, and two LED's so we can light her eyes.
 
 ### 1. Index
 ### 2. Components page
